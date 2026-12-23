@@ -1,0 +1,17 @@
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\bin\Debug\net10.0\AdvancedCSharpSessionOne.exe
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\bin\Debug\net10.0\AdvancedCSharpSessionOne.deps.json
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\bin\Debug\net10.0\AdvancedCSharpSessionOne.runtimeconfig.json
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\bin\Debug\net10.0\AdvancedCSharpSessionOne.runtimeconfig.dev.json
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\bin\Debug\net10.0\AdvancedCSharpSessionOne.dll
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\bin\Debug\net10.0\AdvancedCSharpSessionOne.pdb
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\AdvancedCSharpSessionOne.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\AdvancedCSharpSessionOne.AssemblyInfoInputs.cache
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\AdvancedCSharpSessionOne.AssemblyInfo.cs
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\AdvancedCSharpSessionOne.csproj.CoreCompileInputs.cache
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\AdvancedCSharpSessionOne.sourcelink.json
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\AdvancedCSharpSessionOne.dll
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\refint\AdvancedCSharpSessionOne.dll
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\AdvancedCSharpSessionOne.pdb
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\AdvancedCSharpSessionOne.genruntimeconfig.cache
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\ref\AdvancedCSharpSessionOne.dll
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionOne\obj\Debug\net10.0\Advanced.1EDE6FF5.Up2Date
